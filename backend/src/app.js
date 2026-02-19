@@ -10,7 +10,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const SECRET_KEY = 'clave_secreta'; 
+const SECRET_KEY = 'EzequielGS19972204'; 
 
 // ==========================================
 // RUTAS DE AUTENTICACIÓN (LOGIN Y REGISTRO)

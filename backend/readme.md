@@ -68,7 +68,7 @@ Sigue estos pasos para levantar el servidor de desarrollo en tu máquina local.
 3. **Configurar Variables de Entorno:**
    Crea un archivo llamado `.env` en la raíz del proyecto (al mismo nivel que `package.json`) y agrega tu clave secreta para la firma de tokens:
    ```env
-   SECRET_KEY="clave_secreta_pps_ezequiel"
+   SECRET_KEY="EzequielGS19972204"
    ```
 
 4. **Inicializar y migrar la Base de Datos:**

@@ -39,7 +39,7 @@ Debido a que el Frontend y el Backend operan de manera independiente, cada capa 
 
 Por favor, dirígete al archivo `README.md` de la carpeta correspondiente para ver el detalle técnico, los diagramas de arquitectura y los pasos para levantar el entorno de desarrollo:
 
-👉 **[Ver Documentación del Backend](./backend/README.md)**
-👉 **[Ver Documentación del Frontend](./frontend/README.md)**
+👉 **[Ver Documentación del Backend](./backend/readme.md)**
+👉 **[Ver Documentación del Frontend](./frontend/readme.md)**
 
 ---
