@@ -1,0 +1,35 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  // ESTRATEGIA PPS:
+  // Usamos "sqlite" para desarrollar rápido en local.
+  // Cuando despliegues en Render/Vercel, cambiarás esto a "postgresql".
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Entidad 1: Usuario
+model Usuario {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  nombre    String?
+  creadoEn  DateTime @default(now())
+  notas     Nota[]   // Relación 1 a N: Un usuario tiene muchas notas
+}
+
+// Entidad 2: Notas
+model Nota {
+  id          Int      @id @default(autoincrement())
+  titulo      String
+  descripcion String
+  etiqueta    String   // Ej: Trabajo, Personal
+  archivada   Boolean  @default(false)
+  creadoEn    DateTime @default(now())
+  fechaDesde  String
+  fechaHasta  String
+  usuarioId   Int
+  usuario     Usuario  @relation(fields: [usuarioId], references: [id])
+}
